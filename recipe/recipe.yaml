@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "5.18.1"
+  version: "5.19.0"
 
 package:
   name: python-socketio
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/python-socketio/python_socketio-${{ version }}.tar.gz
-  sha256: 07ab0e7c94a52833a67af1dc05958ad6fb0de69adc87de9198a61b22588c40d4
+  sha256: 86a7119eb8c96ce647c12270bae3e7c6d7738cdfcd59715be1a4c18d1f57f8a5
 
 build:
   number: 0
